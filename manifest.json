@@ -5,7 +5,7 @@
 	"authors": ["sunntacular"],
 	"version": "0.1.0",
 	"frameworkVersion": "3.0.0",
-	"url": null,
+	"url": "https://github.com/sunntacular/smf-ica19-overt",
 	"conditions": { "supportedGames": ["h3"] },
 	"data": {
 		"contentFolders": ["content"],
