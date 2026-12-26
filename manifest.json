@@ -1,0 +1,13 @@
+{
+	"$schema": "https://raw.githubusercontent.com/hitman-rs/simple-mod-framework/main/docs/.gitbook/assets/manifest-schema.json",
+	"version": "0.1.0",
+	"id": "YourPreferredAlias.AnIDForTheMod",
+	"name": "Test Mod",
+	"description": "A truly amazing mod",
+	"authors": ["Your Preferred Alias"],
+	"frameworkVersion": "3.0.0",
+	"url": null,
+	"conditions": {
+		"supportedGames": ["h3"]
+	}
+}
