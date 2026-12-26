@@ -1,13 +1,24 @@
 {
-	"$schema": "https://raw.githubusercontent.com/hitman-rs/simple-mod-framework/main/docs/.gitbook/assets/manifest-schema.json",
+	"id": "Sunntacular.ICA19Overt",
+	"name": "ICA19 Overt",
+	"description": "Adds an unsuppressed version of the ICA19.",
+	"authors": ["sunntacular"],
 	"version": "0.1.0",
-	"id": "YourPreferredAlias.AnIDForTheMod",
-	"name": "Test Mod",
-	"description": "A truly amazing mod",
-	"authors": ["Your Preferred Alias"],
 	"frameworkVersion": "3.0.0",
 	"url": null,
-	"conditions": {
-		"supportedGames": ["h3"]
+	"conditions": { "supportedGames": ["h3"] },
+	"data": {
+		"contentFolders": ["content"],
+		"localisation": {
+			"ui_firearms_hero_pistol_tactical_base2_name": {
+				"english": "ICA19 Overt"
+			},
+			"ui_firearms_hero_pistol_tactical_base2_desc": {
+				"english": "A tactical pistol. Custom slide. Low rate of fire with high damage."
+			},
+			"ui_firearms_hero_pistol_tactical_base_desc": {
+				"english": "A tactical pistol. Custom slide with suppressor. Low rate of fire with high damage."
+			}
+		}
 	}
 }

@@ -1,0 +1,22 @@
+{
+	"341ba426-d52d-4ae3-97a9-40b9b3633d76": {
+		"AppliedModifiers": ["00000000-0000-0000-0000-000000000000"],
+		"AudioHeadType": "eWBC_AudioHeadTailType_Normal",
+		"AudioTailType": "eWBC_AudioHeadTailType_Normal",
+		"AudioWeaponFamily": "eWBC_AudioFamily_Standard",
+		"CanPistolWhip": false,
+		"CheatGroup": "eCGNone",
+		"CheatSpawnGroup_Everything": false,
+		"CommonName": "ICA19 Overt",
+		"Evergreen_CapacityCost": 0.0,
+		"Evergreen_Price": 0.0,
+		"Evergreen_Rarity": 0.0,
+		"HudIcon": "71368587841467152",
+		"Image": "images/unlockables/item_perspective_9e896f52-6339-42d4-9c27-931be526bfa7_0.jpg",
+		"ItemSize": "ITEMSIZE_MEDIUM",
+		"Name_LOC": "ui_firearms_hero_pistol_tactical_base2_name",
+		"Perks": ["NONE"],
+		"Title": "Pistol Tactical",
+		"Description": "ui_firearms_hero_pistol_tactical_base2_desc"
+	}
+}

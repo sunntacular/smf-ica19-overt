@@ -1,0 +1,24 @@
+{
+	"factory": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_ica19chrome.entitytemplate].pc_entitytype",
+	"blueprint": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_ica19chrome.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"030e7bd8f3f88931",
+				{
+					"PatchPropertyValue": [
+						"m_RepositoryId",
+						{
+							"Set": {
+								"type": "ZGuid",
+								"value": "4c9e7f92-c104-4587-8053-35e08f494110"
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}
